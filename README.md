@@ -1,8 +1,8 @@
-# TeXEditor Incremental Engine (Corresponding Source)
+# LucidTeX Incremental Engine (Corresponding Source)
 
-This repository contains the **open-source Corresponding Source** for the TeXEditor incremental `pdfTeX` engine and WebAssembly compiler targets (`pdftex`, `pdftex.wasm`, and `bibtex.wasm`).
+This repository contains the **open-source Corresponding Source** for the LucidTeX incremental `pdfTeX` engine and WebAssembly compiler targets (`pdftex`, `pdftex.wasm`, and `bibtex.wasm`).
 
-> **Try the live web app:** https://texeditor-web.texeditor-beta.workers.dev/
+> **Try the live web app:** https://lucidtex-web.lucidtex.workers.dev/
 
 ## What Is Included
 
@@ -21,7 +21,7 @@ This repository contains the **open-source Corresponding Source** for the TeXEdi
 
 ## Licensing
 
-- **TeXEditor Engine & Build Scripts (`engine/src/`, `engine/include/`, `scripts/`):** Licensed under the **GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`)**. See [LICENSE](LICENSE) and [engine/LICENSE](engine/LICENSE).
+- **LucidTeX Engine & Build Scripts (`engine/src/`, `engine/include/`, `scripts/`):** Licensed under the **GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`)**. See [LICENSE](LICENSE) and [engine/LICENSE](engine/LICENSE).
 - **Modified Upstream `pdfTeX` / TeX Live Hooks (`engine/tl-hooks/`):** Retain their original upstream copyright headers and `GPL-2.0-or-later` notices (see [NOTICE](NOTICE)). Per Donald E. Knuth / e-TeX / TeX Live conventions, upstream `pdftex.web` is left untouched and Web2C modifications live in `engine/tl-hooks/pdftexdir/pdftex.ch`.
 - **Combined Engine Binaries:** Combined under `AGPL-3.0-or-later` via GNU GPLv3 Section 13 compatibility with `GPL-2.0-or-later`.
 - **Upstream Attribution:** Built on **TeX** (Donald E. Knuth), **e-TeX** (Peter Breitenlohner & NTS), **pdfTeX** (Han The Thanh), and **TeX Live** (`https://github.com/TeX-Live/texlive-source.git`, commit `73900753804455f80d9e04cbed39eea2b415968e`).

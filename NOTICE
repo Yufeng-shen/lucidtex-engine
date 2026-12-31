@@ -1,4 +1,4 @@
-TeXEditor Incremental Engine — Copyright & Modification Notice
+LucidTeX Incremental Engine — Copyright & Modification Notice
 ================================================================
 
 This notice is provided in accordance with GNU GPLv3 / GNU AGPLv3 Section 5(a)
@@ -6,7 +6,7 @@ to carry prominent notices of modifications made to upstream works.
 
 Modified by: Yufeng Shen
 Modification year: 2026
-License for TeXEditor engine additions and build scripts:
+License for LucidTeX engine additions and build scripts:
   GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
   See LICENSE and engine/LICENSE.
 
@@ -38,6 +38,6 @@ Modified Upstream Files (patched against commit 73900753804455f80d9e04cbed39eea2
 
 Combined Corresponding Source:
   When compiled and linked into pdftex / pdftex.wasm / bibtex.wasm, the
-  TeXEditor AGPL-3.0-or-later engine modules (engine/src/, engine/include/) and
+  LucidTeX AGPL-3.0-or-later engine modules (engine/src/, engine/include/) and
   upstream GPL-2.0-or-later Web2C/pdfTeX sources are distributed together under
   the GNU AGPLv3 (compatible with GPL-2.0-or-later via GPLv3 Section 13).
